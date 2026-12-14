@@ -745,6 +745,10 @@
   * Zouchouten x Principality + SL Bonus EXP = Hua Po Lv. 23
 * Request #26: Bring me an Onimaru Kunitsuna.
   * Arqa II 54 > 3-lock Chest > Onimaru Kunitsuna
+* Persona loadout before leaving
+  * Justice
+  * Fortune (fuse Fortuna or/and Sandman)
+  * Strength
 ---
 #### Mon 6/15
 ##### Class
@@ -947,6 +951,10 @@
   * Rescue 3 missing people
   * Collect rewards the next day from Police Station after rescuing people
 * Achievement: Extracurricular Excellence
+* Persona loadout before leaving
+  * Priestess
+  * Hermit
+  * Hanged Man
 ---
 #### Mon 7/6
 ##### After School
@@ -1499,6 +1507,9 @@
 * Request #50: Perform King and I.
   * You only need to unlock it, not perform it
   * Unlocked with King Frost and Black Frost from earlier
+* Persona loadout before leaving
+  * Priestess
+  * Lovers
 ---
 #### Sat 9/5
 ##### Evening
@@ -1781,6 +1792,9 @@
   * Defeat the rare Shadow in the fourth block, Tziah, and bring back 1 Sumptuous Coin.
 * Request #65: Bring me an Ote-gine.
   * Tziah I 143 > 3-lock Chest > Ote-gine
+* Persona loadout before leaving
+  * Lovers
+  * Justice
 ---
 #### Fri 10/2
 ##### After School
@@ -2063,6 +2077,10 @@
 * Request #71: Fusion Series #6: Strength, Siegfried
   * Have a Siegfried with the skill Endure
   * Hecatoncheires (Endure) x Shiki-Ouji = Siegfried (Endure)
+* Persona loadout before leaving
+  * Justice
+  * Tower
+  * Lovers
 ---
 #### Sat 10/31
 ##### After School
